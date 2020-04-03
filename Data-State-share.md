@@ -9,8 +9,11 @@ Wie haben wir einen verteilten state über mehrere browser?
 * Der Server macht alle Mutationen mit und hat somit immer den letzten Stand
 
 ## Warum
-Wir sollten eine möglichst "dumme" und schnelle Implementierung haben.
+Wir sollten eine möglichst "dumme" und schnelle Implementierung haben. So können wir die ganze Entwicklung "lokal" machen und sobald wir soweit sind, noch den Sync-Teil integrieren. Stores/Muttations kennen wir alle.
 
 ## Implementierung
 * Mutationen müssen beim senden an den server einen Zeitstempel/Versionsnummer erhalten. 
+* Mutationen sollten möglichst granular geschehen um Konflikte zu vermeiden. Also nur die Keys, die wirklich geändert wurden, werden gesendet. 
+
+
 
