@@ -15,5 +15,5 @@ Wir sollten eine möglichst "dumme" und schnelle Implementierung haben. So könn
 * Mutationen müssen beim senden an den server einen Zeitstempel/Versionsnummer erhalten. 
 * Mutationen sollten möglichst granular geschehen um Konflikte zu vermeiden. Also nur die Keys, die wirklich geändert wurden, werden gesendet. 
 
-
-
+## Status
+Ich habe von einem privaten projekt einwenig code, den man wiederverwenden kann. Damals hate ich auf Heroku gehostet. 
